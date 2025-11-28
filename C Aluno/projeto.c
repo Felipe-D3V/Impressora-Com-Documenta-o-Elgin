@@ -283,7 +283,11 @@ static void imprimirXMLSAT(void)
 
 static void imprimirXMLCancelamentoSAT(void)
 {
-    // Caminho padrão do arquivo (ajuste se precisar)
+   if (g_conectada == 0) {
+   printf("Erro: Conexao nao aberta.\n");
+   return;
+   }
+	// Caminho padrão do arquivo (ajuste se precisar)
     const char *xmlPath = "C:\\Users\\anjos_gomes\\Downloads\\C Aluno\\C Aluno\\CANC_SAT.xml";
 
     // Assinatura fixa informada no comentário
@@ -296,6 +300,7 @@ static void imprimirXMLCancelamentoSAT(void)
         "YVFCDtYR9Hi5qgdk31v23w==";
 
     int retorno = ImprimeXMLCancelamentoSAT(xmlPath, assinatura, 0);
+
 
     if (retorno != 0) {
         printf("Erro ImprimeXMLCancelamentoSAT. Codigo=%d\n", retorno);
@@ -432,4 +437,5 @@ int main(void)
 
     return 0;
 }
+
 
