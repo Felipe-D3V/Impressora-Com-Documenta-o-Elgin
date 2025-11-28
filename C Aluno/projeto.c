@@ -265,7 +265,7 @@ int ret;
 static void imprimirXMLSAT(void)
 {
       if(g_conectada == 1){
-    	char dados[200] = "path=C:\\Users\\anjos_gomes\\Downloads\\C Aluno\\C Aluno\\XMLSAT.xml";
+    	char dados[200] = "path=.\XMLSAT.xml";
     	int retorno = ImprimeXMLSAT(dados, 0);
     	
     	if(retorno == 0){
@@ -288,7 +288,7 @@ static void imprimirXMLCancelamentoSAT(void)
    return;
    }
 	// Caminho padrão do arquivo (ajuste se precisar)
-    const char *xmlPath = "C:\\Users\\anjos_gomes\\Downloads\\C Aluno\\C Aluno\\CANC_SAT.xml";
+    const char *xmlPath = "C:.\CANC_SAT.xml";
 
     // Assinatura fixa informada no comentário
     const char *assinatura =
@@ -437,5 +437,6 @@ int main(void)
 
     return 0;
 }
+
 
 
